@@ -1,214 +1,200 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wedding Invitation - Kalyan & Surekha</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --gold: #D4AF37;
-            --cream: #FFFDF5;
-            --dark-gold: #996515;
-        }
 
-        body {
-            background-color: #f8f1e7;
-            font-family: 'Poppins', sans-serif;
-            overflow-x: hidden;
-        }
+```
+<!-- Open Graph Meta Tags for Link Preview -->
+<meta property="og:title" content="Kalyan & Surekha Wedding Invitation" />
+<meta property="og:description" content="You're invited to our special day 💍 | 06 May 2026" />
+<meta property="og:image" content="https://kalyanpawar.github.io/Marriage_Invitation/preview.png" />
+<meta property="og:url" content="https://kalyanpawar.github.io/Marriage_Invitation/" />
+<meta property="og:type" content="website" />
 
-        .invitation-card {
-            background-color: var(--cream);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
-            position: relative;
-            overflow: hidden;
-            border: 1px solid rgba(212, 175, 55, 0.3);
-        }
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
 
-        .font-serif-elegant {
-            font-family: 'Playfair Display', serif;
-        }
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-        .font-script {
-            font-family: 'Dancing Script', cursive;
-        }
+<style>
+    :root {
+        --gold: #D4AF37;
+        --cream: #FFFDF5;
+        --dark-gold: #996515;
+    }
 
-        .gold-text {
-            color: var(--dark-gold);
-        }
+    body {
+        background-color: #f8f1e7;
+        font-family: 'Poppins', sans-serif;
+        overflow-x: hidden;
+    }
 
-        .border-gold {
-            border: 2px solid var(--gold);
-        }
+    .invitation-card {
+        background-color: var(--cream);
+        box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(212, 175, 55, 0.3);
+    }
 
-        /* Decorative Corners */
-        .corner {
-            position: absolute;
-            width: 150px;
-            height: 150px;
-            z-index: 10;
-            pointer-events: none;
-            opacity: 0.8;
-        }
+    .font-serif-elegant {
+        font-family: 'Playfair Display', serif;
+    }
 
-        .corner-tl { top: 0; left: 0; transform: rotate(0deg); }
-        .corner-tr { top: 0; right: 0; transform: rotate(90deg); }
-        .corner-bl { bottom: 0; left: 0; transform: rotate(-90deg); }
-        .corner-br { bottom: 0; right: 0; transform: rotate(180deg); }
+    .font-script {
+        font-family: 'Dancing Script', cursive;
+    }
 
-        /* Animation */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
+    .gold-text {
+        color: var(--dark-gold);
+    }
 
-        .animate-fade-in {
-            animation: fadeIn 1.5s ease-out forwards;
-        }
+    .border-gold {
+        border: 2px solid var(--gold);
+    }
 
-        .delay-1 { animation-delay: 0.5s; opacity: 0; }
-        .delay-2 { animation-delay: 1s; opacity: 0; }
-        .delay-3 { animation-delay: 1.5s; opacity: 0; }
+    .corner {
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        z-index: 10;
+        pointer-events: none;
+        opacity: 0.8;
+    }
 
-        .petal {
-            position: fixed;
-            background-color: #ffb7c5;
-            border-radius: 150% 0 150% 0;
-            z-index: 50;
-            pointer-events: none;
-            opacity: 0.6;
-        }
-    </style>
+    .corner-tl { top: 0; left: 0; transform: rotate(0deg); }
+    .corner-tr { top: 0; right: 0; transform: rotate(90deg); }
+    .corner-bl { bottom: 0; left: 0; transform: rotate(-90deg); }
+    .corner-br { bottom: 0; right: 0; transform: rotate(180deg); }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fade-in {
+        animation: fadeIn 1.5s ease-out forwards;
+    }
+
+    .delay-1 { animation-delay: 0.5s; opacity: 0; }
+    .delay-2 { animation-delay: 1s; opacity: 0; }
+    .delay-3 { animation-delay: 1.5s; opacity: 0; }
+
+    .petal {
+        position: fixed;
+        background-color: #ffb7c5;
+        border-radius: 150% 0 150% 0;
+        z-index: 50;
+        pointer-events: none;
+        opacity: 0.6;
+    }
+</style>
+```
+
 </head>
+
 <body class="flex items-center justify-center min-h-screen p-4 md:p-8">
 
-    <!-- Falling Petals Container -->
-    <div id="petal-container"></div>
+<div id="petal-container"></div>
 
-    <div class="invitation-card max-w-2xl w-full p-8 md:p-16 text-center animate-fade-in">
-        
-        <!-- Decorative Corners SVG -->
-        <svg class="corner corner-tl" viewBox="0 0 200 200">
-            <path d="M0,0 L100,0 Q50,50 0,100 Z" fill="#D4AF37" opacity="0.2"/>
-            <path d="M0,40 Q60,60 40,0" fill="none" stroke="#D4AF37" stroke-width="1"/>
-            <circle cx="20" cy="20" r="5" fill="#D4AF37" />
-        </svg>
-        <svg class="corner corner-tr" viewBox="0 0 200 200">
-            <path d="M0,0 L100,0 Q50,50 0,100 Z" fill="#D4AF37" opacity="0.2"/>
-            <path d="M0,40 Q60,60 40,0" fill="none" stroke="#D4AF37" stroke-width="1"/>
-        </svg>
-        <svg class="corner corner-bl" viewBox="0 0 200 200">
-            <path d="M0,0 L100,0 Q50,50 0,100 Z" fill="#D4AF37" opacity="0.2"/>
-            <path d="M0,40 Q60,60 40,0" fill="none" stroke="#D4AF37" stroke-width="1"/>
-        </svg>
-        <svg class="corner corner-br" viewBox="0 0 200 200">
-            <path d="M0,0 L100,0 Q50,50 0,100 Z" fill="#D4AF37" opacity="0.2"/>
-            <path d="M0,40 Q60,60 40,0" fill="none" stroke="#D4AF37" stroke-width="1"/>
-        </svg>
+<div class="invitation-card max-w-2xl w-full p-8 md:p-16 text-center animate-fade-in">
 
-        <!-- Main Content -->
-        <div class="relative z-20">
-            <p class="text-lg md:text-xl gold-text tracking-widest uppercase mb-4 animate-fade-in delay-1">
-                Wedding Invitation
-            </p>
-            
-            <div class="w-16 h-px bg-gold-text mx-auto mb-8 bg-[#D4AF37]"></div>
+```
+<div class="relative z-20">
+    <p class="text-lg md:text-xl gold-text tracking-widest uppercase mb-4 animate-fade-in delay-1">
+        Wedding Invitation
+    </p>
 
-            <p class="italic text-gray-600 mb-2 animate-fade-in delay-1">With the blessings of our elders,</p>
-            <p class="text-gray-700 mb-8 animate-fade-in delay-1">we cordially invite you to celebrate the auspicious wedding of</p>
+    <div class="w-16 h-px bg-[#D4AF37] mx-auto mb-8"></div>
 
-            <div class="my-10 animate-fade-in delay-2">
-                <h1 class="font-script text-6xl md:text-8xl gold-text mb-4">Kalyan</h1>
-                <p class="font-serif-elegant text-3xl italic text-gray-400">&</p>
-                <h1 class="font-script text-6xl md:text-8xl gold-text mt-4">Surekha</h1>
-            </div>
+    <p class="italic text-gray-600 mb-2 animate-fade-in delay-1">
+        With the blessings of our elders,
+    </p>
+    <p class="text-gray-700 mb-8 animate-fade-in delay-1">
+        we cordially invite you to celebrate the auspicious wedding of
+    </p>
 
-            <div class="space-y-4 mb-12 animate-fade-in delay-3">
-                <div class="flex items-center justify-center space-x-4">
-                    <div class="h-px w-8 bg-gray-300"></div>
-                    <p class="font-serif-elegant text-2xl text-gray-800">Wednesday</p>
-                    <div class="h-px w-8 bg-gray-300"></div>
-                </div>
-                
-                <p class="text-3xl font-bold text-gray-900">06<sup>th</sup> May 2026</p>
-                <p class="text-xl gold-text font-semibold">at 12:35 PM</p>
-            </div>
-
-            <div class="bg-[#fcf8f0] p-6 rounded-lg border border-[#eaddcd] mb-12 animate-fade-in delay-3">
-                <p class="uppercase tracking-widest text-xs text-gray-500 mb-2">Venue</p>
-                <p class="font-serif-elegant text-2xl text-gray-800 leading-tight">
-                    Ichchhamani Mangal Karyalay
-                </p>
-                <p class="text-gray-600 mt-1">Vadala Mahadev</p>
-            </div>
-
-            <p class="italic text-gray-600 max-w-sm mx-auto leading-relaxed animate-fade-in delay-3">
-                We request the honor of your presence to bless the couple on their special day.
-            </p>
-
-            <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in delay-3">
-                <a href="https://share.google/iq9y4X1aylUcbfVly" target="_blank" class="flex items-center gap-2 px-6 py-2 border-gold gold-text rounded-full hover:bg-[#D4AF37] hover:text-white transition-all duration-300 text-sm uppercase tracking-widest font-semibold">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
-                    </svg>
-                    Venue Location
-                </a>
-                <button onclick="saveToCalendar()" class="px-6 py-2 bg-[#D4AF37] text-white rounded-full hover:bg-[#996515] transition-all duration-300 text-sm uppercase tracking-widest font-semibold">
-                    Save the Date
-                </button>
-            </div>
-        </div>
+    <div class="my-10 animate-fade-in delay-2">
+        <h1 class="font-script text-6xl md:text-8xl gold-text mb-4">Kalyan</h1>
+        <p class="font-serif-elegant text-3xl italic text-gray-400">&</p>
+        <h1 class="font-script text-6xl md:text-8xl gold-text mt-4">Surekha</h1>
     </div>
 
-    <script>
-        // Petal Animation
-        function createPetal() {
-            const container = document.getElementById('petal-container');
-            const petal = document.createElement('div');
-            petal.className = 'petal';
-            
-            const startX = Math.random() * window.innerWidth;
-            const size = Math.random() * 10 + 10;
-            const duration = Math.random() * 5 + 5;
-            
-            petal.style.left = startX + 'px';
-            petal.style.top = '-20px';
-            petal.style.width = size + 'px';
-            petal.style.height = size + 'px';
-            petal.style.animation = `fall ${duration}s linear forwards`;
-            
-            container.appendChild(petal);
-            
-            setTimeout(() => {
-                petal.remove();
-            }, duration * 1000);
-        }
+    <div class="space-y-4 mb-12 animate-fade-in delay-3">
+        <p class="font-serif-elegant text-2xl text-gray-800">Wednesday</p>
+        <p class="text-3xl font-bold text-gray-900">06<sup>th</sup> May 2026</p>
+        <p class="text-xl gold-text font-semibold">at 12:35 PM</p>
+    </div>
 
-        const style = document.createElement('style');
-        style.innerHTML = `
-            @keyframes fall {
-                to {
-                    transform: translateY(100vh) translateX(${Math.random() * 100 - 50}px) rotate(720deg);
-                }
-            }
-        `;
-        document.head.appendChild(style);
+    <div class="bg-[#fcf8f0] p-6 rounded-lg border border-[#eaddcd] mb-12 animate-fade-in delay-3">
+        <p class="uppercase tracking-widest text-xs text-gray-500 mb-2">Venue</p>
+        <p class="font-serif-elegant text-2xl text-gray-800">
+            Ichchhamani Mangal Karyalay
+        </p>
+        <p class="text-gray-600 mt-1">Vadala Mahadev</p>
+    </div>
 
-        setInterval(createPetal, 400);
+    <p class="italic text-gray-600 max-w-sm mx-auto animate-fade-in delay-3">
+        We request the honor of your presence to bless the couple on their special day.
+    </p>
 
-        function saveToCalendar() {
-            const title = "Kalyan and Surekha's Wedding";
-            const location = "Ichchhamani Mangal Karyalay, Vadala Mahadev";
-            const details = "We request your presence to bless the couple. Venue Link: https://share.google/iq9y4X1aylUcbfVly";
-            const startDate = "20260506T123500";
-            const endDate = "20260506T160000";
-            
-            const calendarUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${startDate}/${endDate}&details=${encodeURIComponent(details)}&location=${encodeURIComponent(location)}`;
-            
-            window.open(calendarUrl, '_blank');
-        }
-    </script>
+    <div class="mt-12 flex flex-col sm:flex-row gap-4 justify-center animate-fade-in delay-3">
+        <a href="https://share.google/iq9y4X1aylUcbfVly" target="_blank"
+           class="px-6 py-2 border-gold gold-text rounded-full hover:bg-[#D4AF37] hover:text-white transition text-sm uppercase font-semibold">
+           Venue Location
+        </a>
+
+        <button onclick="saveToCalendar()"
+                class="px-6 py-2 bg-[#D4AF37] text-white rounded-full hover:bg-[#996515] transition text-sm uppercase font-semibold">
+            Save the Date
+        </button>
+    </div>
+</div>
+```
+
+</div>
+
+<script>
+function createPetal() {
+    const container = document.getElementById('petal-container');
+    const petal = document.createElement('div');
+    petal.className = 'petal';
+
+    const startX = Math.random() * window.innerWidth;
+    const size = Math.random() * 10 + 10;
+    const duration = Math.random() * 5 + 5;
+
+    petal.style.left = startX + 'px';
+    petal.style.top = '-20px';
+    petal.style.width = size + 'px';
+    petal.style.height = size + 'px';
+    petal.style.animation = `fall ${duration}s linear forwards`;
+
+    container.appendChild(petal);
+
+    setTimeout(() => petal.remove(), duration * 1000);
+}
+
+const style = document.createElement('style');
+style.innerHTML = `
+@keyframes fall {
+    to {
+        transform: translateY(100vh) translateX(${Math.random() * 100 - 50}px) rotate(720deg);
+    }
+}`;
+document.head.appendChild(style);
+
+setInterval(createPetal, 400);
+
+function saveToCalendar() {
+    const url = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kalyan%20and%20Surekha%20Wedding";
+    window.open(url, "_blank");
+}
+</script>
+
 </body>
 </html>
